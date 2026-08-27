@@ -38,7 +38,9 @@ A Natural Language Processing (NLP) recommendation engine designed to deliver in
 ---
 
 ## 📽️ Video Demonstration
-- **LinkedIn Demo Video:** [Paste your LinkedIn video post link here]
+- LinkedIn Demo Video:
+          Stock Price Prediction: https://lnkd.in/p/g329ynP6
+          Movie Recommendation: https://lnkd.in/p/gmqy2waZ
 
 ---
 
